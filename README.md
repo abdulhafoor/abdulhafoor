@@ -1,4 +1,4 @@
-# Hey, I'm Abdul Hafoor (Nisay) 👋
+# Hey, I'm Abdul Hafoor (Nisay) 
 
 ### Cybersecurity Engineer in the Making | Builder | Blue Team
 
